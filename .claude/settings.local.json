@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version 2>&1; python3 --version 2>&1; node --version 2>&1)",
+      "PowerShell(python -c \"import tkinter; print\\('tkinter OK'\\); import winsound; print\\('winsound OK'\\)\")",
+      "PowerShell($f = Get-Item \"d:\\\\微信\\\\xwechat_files\\\\wxid_bl83lsm18oaq22_e5bf\\\\temp\\\\RWTemp\\\\2026-06\\\\9e20f478899dc29eb19741386f9343c8\\\\8bce13ead867a7db05fa58031faf9ded.png\"; Write-Output \"Size: $\\($f.Length\\) bytes\"; Write-Output \"Exists: $\\($f.Exists\\)\")",
+      "PowerShell(Start-Process python -ArgumentList \"C:\\\\Users\\\\12285\\\\Desktop\\\\cc\\\\pomodoro.py\" -WindowStyle Normal)",
+      "PowerShell(cd C:\\\\Users\\\\12285\\\\Desktop\\\\cc; \\(Get-Content pomodoro.py | Measure-Object -Line\\).Lines; Write-Output \"lines total\"; Start-Process python -ArgumentList \"pomodoro.py\" -WindowStyle Normal; Write-Output \"App launched\")",
+      "PowerShell(git config *)",
+      "PowerShell($sshDir = \"$env:USERPROFILE\\\\.ssh\"; if \\(-not \\(Test-Path $sshDir\\)\\) { New-Item -ItemType Directory -Path $sshDir -Force | Out-Null }; if \\(Test-Path \"$sshDir\\\\id_ed25519.pub\"\\) { Write-Output \"SSH Key 已存在:\"; Get-Content \"$sshDir\\\\id_ed25519.pub\" } else { Write-Output \"生成新的 SSH Key...\"; ssh-keygen -t ed25519 -C \"lyly236384@gmail.com\" -f \"$sshDir\\\\id_ed25519\" -N '\"\"' 2>&1; if \\(Test-Path \"$sshDir\\\\id_ed25519.pub\"\\) { Write-Output \"生成成功!\"; Get-Content \"$sshDir\\\\id_ed25519.pub\" } })",
+      "PowerShell(ssh -o StrictHostKeyChecking=accept-new -T git@github.com 2>&1)",
+      "PowerShell(gh *)",
+      "PowerShell(winget install *)"
+    ]
+  }
+}
